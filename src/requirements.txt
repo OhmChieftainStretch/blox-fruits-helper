@@ -1,0 +1,3 @@
+# runtime pins for blox-fruits-helper (2pfu-ba36dd)
+click>=8,<9
+# page-2pfu-ba36dd
