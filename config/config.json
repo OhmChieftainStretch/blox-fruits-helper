@@ -1,0 +1,15 @@
+{
+  "build": "2pfu-ba36dd",
+  "stack": [
+    "javascript",
+    "python",
+    "typescript"
+  ],
+  "flags": {
+    "core": true,
+    "utils": false,
+    "misc": false
+  },
+  "revision": 690,
+  "mark": "page-2pfu-ba36dd"
+}
