@@ -1,0 +1,6 @@
+# 2pfu-ba36dd
+node_modules/
+*.log
+*.tsbuildinfo
+__pycache__/
+# page-2pfu-ba36dd
