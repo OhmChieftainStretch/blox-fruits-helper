@@ -1,0 +1,17 @@
+[project]
+name = "blox-fruits-helper"
+version = "0.3.0"
+description = "Sample preset printer for Blox Fruits"
+requires-python = ">=3.9"
+dependencies = []
+
+[project.scripts]
+blox-fruits-helper = "blox_fruits_helper.cli:main"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+# page-2pfu-ba36dd
